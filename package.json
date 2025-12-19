@@ -1,0 +1,16 @@
+{
+  "name": "get-biggest-dependents",
+  "version": "1.0.0",
+  "description": "Get all dependents of an npm package, sorted by download count",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "bun run src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
